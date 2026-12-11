@@ -1,0 +1,10 @@
+store_location,hour,hour_label,transactions,units_sold,gross_sales,store_transaction_share_pct,workload_index_vs_store_hour_mean,relative_workload,planning_action
+Astoria,10,10:00 AM,5291,7388,24426.12,10.456728393841775,1.3593746911994309,HIGH,Review additional staffing coverage
+Astoria,9,9:00 AM,5083,7055,23183.57,10.04565307614775,1.3059348998992075,HIGH,Review additional staffing coverage
+Astoria,8,8:00 AM,4966,6756,22805.9,9.81442320994486,1.275875017292832,HIGH,Review additional staffing coverage
+Hell's Kitchen,10,10:00 AM,6957,9873,33605.81,13.712427318419238,2.0568640977628854,HIGH,Review additional staffing coverage
+Hell's Kitchen,8,8:00 AM,6909,9653,31544.44,13.617818074307678,2.0426727111461513,HIGH,Review additional staffing coverage
+Hell's Kitchen,9,9:00 AM,6767,9393,32874.29,13.337932393810977,2.0006898590716466,HIGH,Review additional staffing coverage
+Lower Manhattan,10,10:00 AM,6297,9452,30641.46,13.178602821146038,1.9767904231719058,HIGH,Review additional staffing coverage
+Lower Manhattan,9,9:00 AM,5914,8922,29111.67,12.377045749445397,1.8565568624168096,HIGH,Review additional staffing coverage
+Lower Manhattan,7,7:00 AM,5792,8850,28536.62,12.121719475953288,1.8182579213929932,HIGH,Review additional staffing coverage

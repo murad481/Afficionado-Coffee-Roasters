@@ -1,0 +1,5 @@
+target,granularity,target_definition,readiness
+Hourly transaction volume,Store × date × hour,transaction_id count,Requires full transaction_date for forecast
+Daily revenue per store,Store × date,sum(transaction_qty × unit_price),Requires full transaction_date
+Category-level daily demand,Store × date × product_category,sum(transaction_qty),Requires full transaction_date
+Forecast horizons,1–7 days; 14–30 days,chronological recursive forecast,Requires adequate dated history and backtesting

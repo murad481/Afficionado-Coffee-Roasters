@@ -1,0 +1,240 @@
+store_location,product_id,product_detail,product_category,product_type,units_sold,gross_sales,transactions,average_unit_price,unit_share_pct,cumulative_unit_share_pct,abc_class_by_units,inventory_attention
+Astoria,59,Dark chocolate Lg,Drinking Chocolate,Hot chocolate,1755,7897.5,1166,4.5,2.4721443563268584,2.4721443563268584,A,High movement: monitor availability frequently
+Astoria,50,Earl Grey Rg,Tea,Brewed Black tea,1725,4312.5,1137,2.5,2.429885478440929,4.902029834767788,A,High movement: monitor availability frequently
+Astoria,44,Peppermint Rg,Tea,Brewed herbal tea,1673,4182.5,1113,2.5,2.356636756771985,7.258666591539773,A,High movement: monitor availability frequently
+Astoria,57,Spicy Eye Opener Chai Lg,Tea,Brewed Chai tea,1634,5065.400000000001,1126,3.1,2.301700215520277,9.56036680706005,A,High movement: monitor availability frequently
+Astoria,31,Ethiopia Sm,Coffee,Gourmet brewed coffee,1619,3561.8,1081,2.2,2.2805707765773127,11.840937583637363,A,High movement: monitor availability frequently
+Astoria,29,Columbian Medium Roast Rg,Coffee,Gourmet brewed coffee,1613,4032.5,1108,2.5,2.272119001000127,14.113056584637489,A,High movement: monitor availability frequently
+Astoria,61,Sustainably Grown Organic Lg,Drinking Chocolate,Hot chocolate,1581,7509.75,1081,4.75,2.2270428645884692,16.34009944922596,A,High movement: monitor availability frequently
+Astoria,55,Morning Sunrise Chai Lg,Tea,Brewed Chai tea,1577,6308.0,1072,4.0,2.221408347537012,18.56150779676297,A,High movement: monitor availability frequently
+Astoria,35,Jamaican Coffee River Rg,Coffee,Premium brewed coffee,1577,4888.7,1035,3.1,2.221408347537012,20.782916144299982,A,High movement: monitor availability frequently
+Astoria,22,Our Old Time Diner Blend Sm,Coffee,Drip coffee,1575,3150.0,1063,2.0,2.218591089011283,23.001507233311266,A,High movement: monitor availability frequently
+Astoria,38,Latte,Coffee,Barista Espresso,1561,5853.75,1060,3.75,2.198870279331183,25.200377512642447,A,High movement: monitor availability frequently
+Astoria,36,Jamaican Coffee River Lg,Coffee,Premium brewed coffee,1551,5816.25,1058,3.75,2.1847839867025396,27.38516149934499,A,High movement: monitor availability frequently
+Astoria,52,Traditional Blend Chai Rg,Tea,Brewed Chai tea,1548,3870.0,1042,2.5,2.180558098913947,29.565719598258934,A,High movement: monitor availability frequently
+Astoria,54,Morning Sunrise Chai Rg,Tea,Brewed Chai tea,1545,3862.5,1057,2.5,2.176332211125354,31.74205180938429,A,High movement: monitor availability frequently
+Astoria,28,Columbian Medium Roast Sm,Coffee,Gourmet brewed coffee,1543,3086.0,1025,2.0,2.1735149525996253,33.91556676198391,A,High movement: monitor availability frequently
+Astoria,26,Brazilian Rg,Coffee,Organic brewed coffee,1532,4596.0,1032,3.0,2.158020030708118,36.07358679269203,A,High movement: monitor availability frequently
+Astoria,24,Our Old Time Diner Blend Lg,Coffee,Drip coffee,1523,4569.0,1028,3.0,2.145342367342339,38.21892916003437,A,High movement: monitor availability frequently
+Astoria,56,Spicy Eye Opener Chai Rg,Tea,Brewed Chai tea,1520,3875.9999999999995,1002,2.55,2.1411164795537463,40.360045639588115,A,High movement: monitor availability frequently
+Astoria,58,Dark chocolate Rg,Drinking Chocolate,Hot chocolate,1513,5295.5,1031,3.5,2.131256074713696,42.49130171430181,A,High movement: monitor availability frequently
+Astoria,60,Sustainably Grown Organic Rg,Drinking Chocolate,Hot chocolate,1502,5632.5,1022,3.75,2.1157611528221887,44.607062867124,A,High movement: monitor availability frequently
+Astoria,39,Latte Rg,Coffee,Barista Espresso,1496,6358.0,988,4.25,2.1073093772450027,46.714372244369,A,High movement: monitor availability frequently
+Astoria,47,Serenity Green Tea Lg,Tea,Brewed Green tea,1488,4464.0,1007,3.0,2.0960403431420884,48.810412587511095,A,High movement: monitor availability frequently
+Astoria,53,Traditional Blend Chai Lg,Tea,Brewed Chai tea,1482,4446.0,994,3.0,2.087588567564903,50.898001155075995,A,High movement: monitor availability frequently
+Astoria,42,Lemon Grass Rg,Tea,Brewed herbal tea,1481,3702.5,997,2.5,2.0861799383020383,52.984181093378034,A,High movement: monitor availability frequently
+Astoria,23,Our Old Time Diner Blend Rg,Coffee,Drip coffee,1479,3697.5,1027,2.5,2.0833626797763096,55.06754377315434,A,High movement: monitor availability frequently
+Astoria,41,Cappuccino Lg,Coffee,Barista Espresso,1442,6128.5,978,4.25,2.0312433970503303,57.09878717020467,A,High movement: monitor availability frequently
+Astoria,51,Earl Grey Lg,Tea,Brewed Black tea,1439,4317.0,960,3.0,2.0270175092617375,59.12580467946641,A,High movement: monitor availability frequently
+Astoria,30,Columbian Medium Roast Lg,Coffee,Gourmet brewed coffee,1437,4311.0,984,3.0,2.024200250736009,61.15000493020242,A,High movement: monitor availability frequently
+Astoria,37,Espresso shot,Coffee,Barista Espresso,1437,4311.0,953,3.0,2.024200250736009,63.17420518093843,A,High movement: monitor availability frequently
+Astoria,45,Peppermint Lg,Tea,Brewed herbal tea,1422,4266.0,971,3.0,2.003070811793044,65.17727599273147,A,High movement: monitor availability frequently
+Astoria,32,Ethiopia Rg,Coffee,Gourmet brewed coffee,1418,4254.0,956,3.0,1.9974362947415871,67.17471228747306,A,High movement: monitor availability frequently
+Astoria,27,Brazilian Lg,Coffee,Organic brewed coffee,1416,4956.0,926,3.5,1.9946190362158585,69.16933132368892,A,High movement: monitor availability frequently
+Astoria,46,Serenity Green Tea Rg,Tea,Brewed Green tea,1410,3525.0,973,2.5,1.9861672606386727,71.15549858432759,A,High movement: monitor availability frequently
+Astoria,40,Cappuccino,Coffee,Barista Espresso,1409,5283.75,951,3.75,1.9847586313758083,73.1402572157034,A,High movement: monitor availability frequently
+Astoria,25,Brazilian Sm,Coffee,Organic brewed coffee,1396,3071.2000000000003,958,2.2,1.9664464509585724,75.10670366666197,A,High movement: monitor availability frequently
+Astoria,49,English Breakfast Lg,Tea,Brewed Black tea,1388,4164.0,959,3.0,1.9551774168556575,77.06188108351763,A,High movement: monitor availability frequently
+Astoria,43,Lemon Grass Lg,Tea,Brewed herbal tea,1377,4131.0,927,3.0,1.9396824949641505,79.00156357848178,A,High movement: monitor availability frequently
+Astoria,48,English Breakfast Rg,Tea,Brewed Black tea,1339,3347.5,923,2.5,1.8861545829753068,80.88771816145709,A,High movement: monitor availability frequently
+Astoria,34,Jamaican Coffee River Sm,Coffee,Premium brewed coffee,1323,3241.3500000000004,915,2.45,1.8636165147694779,82.75133467622656,B,Medium movement: regular replenishment review
+Astoria,33,Ethiopia Lg,Coffee,Gourmet brewed coffee,1308,4578.0,899,3.5,1.842487075826513,84.59382175205307,B,Medium movement: regular replenishment review
+Astoria,71,Chocolate Croissant,Bakery,Pastry,1023,3836.25,1003,3.75,1.4410277359101857,86.03484948796327,B,Medium movement: regular replenishment review
+Astoria,79,Jumbo Savory Scone,Bakery,Scone,700,2625.0,680,3.75,0.9860404840050148,87.02088997196827,B,Medium movement: regular replenishment review
+Astoria,70,Cranberry Scone,Bakery,Scone,685,2226.25,670,3.25,0.9649110450620502,87.98580101703033,B,Medium movement: regular replenishment review
+Astoria,84,Chocolate syrup,Flavours,Regular syrup,670,536.0,448,0.8,0.9437816061190855,88.92958262314941,B,Medium movement: regular replenishment review
+Astoria,69,Hazelnut Biscotti,Bakery,Biscotti,664,2158.0,645,3.25,0.9353298305418997,89.86491245369132,B,Medium movement: regular replenishment review
+Astoria,77,Oatmeal Scone,Bakery,Scone,653,1959.0,645,3.0,0.9198349086503923,90.7847473623417,B,Medium movement: regular replenishment review
+Astoria,76,Chocolate Chip Biscotti,Bakery,Biscotti,652,2282.0,619,3.5,0.918426279387528,91.70317364172924,B,Medium movement: regular replenishment review
+Astoria,72,Ginger Scone,Bakery,Scone,648,2106.0,640,3.25,0.9127917623360707,92.6159654040653,B,Medium movement: regular replenishment review
+Astoria,74,Ginger Biscotti,Bakery,Biscotti,639,2236.5,617,3.5,0.9001140989702919,93.5160795030356,B,Medium movement: regular replenishment review
+Astoria,73,Almond Croissant,Bakery,Pastry,623,2336.25,615,3.75,0.8775760307644631,94.39365553380006,B,Medium movement: regular replenishment review
+Astoria,75,Croissant,Bakery,Pastry,606,2121.0,585,3.5,0.8536293332957698,95.24728486709583,B,Medium movement: regular replenishment review
+Astoria,78,Scottish Cream Scone,Bakery,Scone,603,2713.5,570,4.5,0.849403445507177,96.096688312603,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,65,Sugar Free Vanilla syrup,Flavours,Sugar free syrup,567,453.6,379,0.7999999999999999,0.798692792044062,96.89538110464707,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,63,Carmel syrup,Flavours,Regular syrup,535,428.0,377,0.8,0.7536166556324041,97.64899776027947,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,64,Hazelnut syrup,Flavours,Regular syrup,434,347.20000000000005,286,0.8,0.6113451000831092,98.26034286036258,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,81,I Need My Bean! T-shirt,Branded,Clothing,111,3083.0,111,27.774774774774773,0.15635784817793805,98.41670070854052,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,83,I Need My Bean! Latte cup,Branded,Housewares,102,1527.0,102,14.970588235294118,0.14368018481215927,98.56038089335269,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,6,Ethiopia,Coffee beans,Gourmet Beans,75,1575.0,75,21.0,0.105647194714823,98.6660280880675,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,82,I Need My Bean! Diner mug,Branded,Housewares,66,847.0,66,12.833333333333334,0.09296953134904425,98.75899761941655,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,5,Columbian Medium Roast,Coffee beans,Gourmet Beans,57,855.0,57,15.0,0.08029186798326549,98.83928948739981,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,12,Peppermint,Loose Tea,Herbal tea,55,492.24999999999994,55,8.95,0.07747460945753687,98.91676409685735,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,13,English Breakfast,Loose Tea,Black tea,55,492.24999999999994,55,8.95,0.07747460945753687,98.99423870631489,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,17,Morning Sunrise Chai,Loose Tea,Chai tea,52,494.0,52,9.5,0.07324872166894394,99.06748742798383,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,7,Jamacian Coffee River,Coffee beans,Premium Beans,51,1007.25,51,19.75,0.07184009240607964,99.13932752038991,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,3,Espresso Roast,Coffee beans,Espresso Beans,51,752.25,51,14.75,0.07184009240607964,99.21116761279599,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,20,Sustainably Grown Organic,Packaged Chocolate,Organic Chocolate,50,380.0,50,7.6,0.07043146314321534,99.2815990759392,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,1,Brazilian - Organic,Coffee beans,Organic Beans,47,846.0,47,18.0,0.06620557535462242,99.34780465129383,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,21,Chili Mayan,Packaged Chocolate,Drinking Chocolate,47,626.51,47,13.33,0.06620557535462242,99.41401022664844,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,4,Primo Espresso Roast,Coffee beans,Espresso Beans,46,940.6999999999999,46,20.45,0.06479694609175811,99.4788071727402,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,2,Our Old Time Diner Blend,Coffee beans,House blend Beans,46,828.0,46,18.0,0.06479694609175811,99.54360411883196,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,8,Civet Cat,Coffee beans,Premium Beans,45,2025.0,45,45.0,0.0633883168288938,99.60699243566086,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,9,Organic Decaf Blend,Coffee beans,Organic Beans,44,990.0,44,22.5,0.0619796875660295,99.6689721232269,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,15,Serenity Green Tea,Loose Tea,Green tea,42,388.5,42,9.25,0.05916242904030088,99.72813455226719,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,11,Lemon Grass,Loose Tea,Herbal tea,42,375.9,42,8.95,0.05916242904030088,99.78729698130749,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,10,Guatemalan Sustainably Grown,Coffee beans,Green beans,40,400.0,40,10.0,0.056345170514572274,99.84364215182207,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,18,Spicy Eye Opener Chai,Loose Tea,Chai tea,37,405.15,37,10.95,0.05211928272597935,99.89576143454805,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,16,Traditional Blend Chai,Loose Tea,Chai tea,31,277.45,31,8.95,0.04366750714879351,99.93942894169683,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,14,Earl Grey,Loose Tea,Black tea,30,268.5,30,8.95,0.0422588778859292,99.98168781958276,C,Low movement: avoid excess ordering and check shelf-life
+Astoria,19,Dark chocolate,Packaged Chocolate,Drinking Chocolate,13,83.2,13,6.4,0.018312180417235986,100.0,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,87,Ouro Brasileiro shot,Coffee,Barista Espresso,1854,5056.2,1363,2.6771093176815848,2.5844403864114756,2.5844403864114756,A,High movement: monitor availability frequently
+Hell's Kitchen,46,Serenity Green Tea Rg,Tea,Brewed Green tea,1601,4002.5,1054,2.5,2.231763246302466,4.8162036327139415,A,High movement: monitor availability frequently
+Hell's Kitchen,54,Morning Sunrise Chai Rg,Tea,Brewed Chai tea,1589,3972.5,1058,2.5,2.2150354768111296,7.031239109525071,A,High movement: monitor availability frequently
+Hell's Kitchen,27,Brazilian Lg,Coffee,Organic brewed coffee,1552,5432.0,1014,3.5,2.1634581875461754,9.194697297071247,A,High movement: monitor availability frequently
+Hell's Kitchen,33,Ethiopia Lg,Coffee,Gourmet brewed coffee,1552,5432.0,1017,3.5,2.1634581875461754,11.358155484617422,A,High movement: monitor availability frequently
+Hell's Kitchen,22,Our Old Time Diner Blend Sm,Coffee,Drip coffee,1550,3100.0,1018,2.0,2.160670225964286,13.518825710581709,A,High movement: monitor availability frequently
+Hell's Kitchen,61,Sustainably Grown Organic Lg,Drinking Chocolate,Hot chocolate,1543,7329.25,1039,4.75,2.1509123604276734,15.66973807100938,A,High movement: monitor availability frequently
+Hell's Kitchen,49,English Breakfast Lg,Tea,Brewed Black tea,1529,4587.0,1016,3.0,2.1313966293544473,17.80113470036383,A,High movement: monitor availability frequently
+Hell's Kitchen,50,Earl Grey Rg,Tea,Brewed Black tea,1522,3805.0,1020,2.5,2.1216387638178347,19.922773464181663,A,High movement: monitor availability frequently
+Hell's Kitchen,25,Brazilian Sm,Coffee,Organic brewed coffee,1520,3344.0000000000005,990,2.2,2.1188508022359454,22.041624266417607,A,High movement: monitor availability frequently
+Hell's Kitchen,52,Traditional Blend Chai Rg,Tea,Brewed Chai tea,1519,3797.5,1007,2.5,2.1174568214450002,24.15908108786261,A,High movement: monitor availability frequently
+Hell's Kitchen,38,Latte,Coffee,Barista Espresso,1500,5625.0,975,3.75,2.0909711864170513,26.25005227427966,A,High movement: monitor availability frequently
+Hell's Kitchen,39,Latte Rg,Coffee,Barista Espresso,1498,6366.5,985,4.25,2.0881832248351615,28.338235499114823,A,High movement: monitor availability frequently
+Hell's Kitchen,40,Cappuccino,Coffee,Barista Espresso,1487,5576.25,987,3.75,2.0728494361347702,30.41108493524959,A,High movement: monitor availability frequently
+Hell's Kitchen,32,Ethiopia Rg,Coffee,Gourmet brewed coffee,1460,4380.0,980,3.0,2.035211954779263,32.446296890028854,A,High movement: monitor availability frequently
+Hell's Kitchen,53,Traditional Blend Chai Lg,Tea,Brewed Chai tea,1453,4359.0,937,3.0,2.02545408924265,34.471750979271505,A,High movement: monitor availability frequently
+Hell's Kitchen,59,Dark chocolate Lg,Drinking Chocolate,Hot chocolate,1452,6534.0,951,4.5,2.024060108451706,36.49581108772321,A,High movement: monitor availability frequently
+Hell's Kitchen,23,Our Old Time Diner Blend Rg,Coffee,Drip coffee,1451,3627.5,955,2.5,2.0226661276607607,38.518477215383975,A,High movement: monitor availability frequently
+Hell's Kitchen,26,Brazilian Rg,Coffee,Organic brewed coffee,1446,4338.0,994,3.0,2.015696223706037,40.53417343909001,A,High movement: monitor availability frequently
+Hell's Kitchen,37,Espresso shot,Coffee,Barista Espresso,1428,4284.0,943,3.0,1.9906045694690326,42.52477800855904,A,High movement: monitor availability frequently
+Hell's Kitchen,28,Columbian Medium Roast Sm,Coffee,Gourmet brewed coffee,1418,2836.0,930,2.0,1.9766647615595858,44.50144277011863,A,High movement: monitor availability frequently
+Hell's Kitchen,60,Sustainably Grown Organic Rg,Drinking Chocolate,Hot chocolate,1414,5302.5,931,3.75,1.971088838395807,46.47253160851444,A,High movement: monitor availability frequently
+Hell's Kitchen,55,Morning Sunrise Chai Lg,Tea,Brewed Chai tea,1413,5652.0,934,4.0,1.969694857604862,48.442226466119294,A,High movement: monitor availability frequently
+Hell's Kitchen,29,Columbian Medium Roast Rg,Coffee,Gourmet brewed coffee,1411,3527.5,955,2.5,1.9669068960229728,50.40913336214227,A,High movement: monitor availability frequently
+Hell's Kitchen,42,Lemon Grass Rg,Tea,Brewed herbal tea,1408,3520.0,932,2.5,1.9627249536501388,52.37185831579241,A,High movement: monitor availability frequently
+Hell's Kitchen,57,Spicy Eye Opener Chai Lg,Tea,Brewed Chai tea,1405,4355.5,955,3.1,1.9585430112773046,54.33040132706971,A,High movement: monitor availability frequently
+Hell's Kitchen,43,Lemon Grass Lg,Tea,Brewed herbal tea,1405,4215.0,945,3.0,1.9585430112773046,56.288944338347015,A,High movement: monitor availability frequently
+Hell's Kitchen,47,Serenity Green Tea Lg,Tea,Brewed Green tea,1405,4215.0,937,3.0,1.9585430112773046,58.24748734962432,A,High movement: monitor availability frequently
+Hell's Kitchen,44,Peppermint Rg,Tea,Brewed herbal tea,1396,3490.0,934,2.5,1.9459971841588024,60.19348453378312,A,High movement: monitor availability frequently
+Hell's Kitchen,56,Spicy Eye Opener Chai Rg,Tea,Brewed Chai tea,1376,3508.7999999999997,933,2.55,1.918117568339908,62.11160210212303,A,High movement: monitor availability frequently
+Hell's Kitchen,36,Jamaican Coffee River Lg,Coffee,Premium brewed coffee,1348,5055.0,888,3.75,1.8790861061934567,63.99068820831649,A,High movement: monitor availability frequently
+Hell's Kitchen,45,Peppermint Lg,Tea,Brewed herbal tea,1346,4038.0,891,3.0,1.8762981446115674,65.86698635292805,A,High movement: monitor availability frequently
+Hell's Kitchen,24,Our Old Time Diner Blend Lg,Coffee,Drip coffee,1341,4023.0,911,3.0,1.8693282406568437,67.7363145935849,A,High movement: monitor availability frequently
+Hell's Kitchen,31,Ethiopia Sm,Coffee,Gourmet brewed coffee,1323,2910.6000000000004,883,2.2,1.8442365864198391,69.58055118000473,A,High movement: monitor availability frequently
+Hell's Kitchen,48,English Breakfast Rg,Tea,Brewed Black tea,1311,3277.5,876,2.5,1.827508816928503,71.40805999693325,A,High movement: monitor availability frequently
+Hell's Kitchen,30,Columbian Medium Roast Lg,Coffee,Gourmet brewed coffee,1308,3924.0,877,3.0,1.8233268745556686,73.23138687148891,A,High movement: monitor availability frequently
+Hell's Kitchen,51,Earl Grey Lg,Tea,Brewed Black tea,1302,3906.0,848,3.0,1.8149629898100004,75.0463498612989,A,High movement: monitor availability frequently
+Hell's Kitchen,41,Cappuccino Lg,Coffee,Barista Espresso,1297,5512.25,900,4.25,1.8079930858552768,76.8543429471542,A,High movement: monitor availability frequently
+Hell's Kitchen,58,Dark chocolate Rg,Drinking Chocolate,Hot chocolate,1263,4420.5,842,3.5,1.760597738963157,78.61494068611735,A,High movement: monitor availability frequently
+Hell's Kitchen,35,Jamaican Coffee River Rg,Coffee,Premium brewed coffee,1241,3847.1,838,3.1,1.7299301615623737,80.34487084767972,A,High movement: monitor availability frequently
+Hell's Kitchen,34,Jamaican Coffee River Sm,Coffee,Premium brewed coffee,1235,3025.75,784,2.45,1.7215662768167055,82.06643712449642,B,Medium movement: regular replenishment review
+Hell's Kitchen,71,Chocolate Croissant,Bakery,Pastry,1042,3907.5,1042,3.75,1.4525279841643783,83.51896510866081,B,Medium movement: regular replenishment review
+Hell's Kitchen,63,Carmel syrup,Flavours,Regular syrup,943,754.4000000000001,604,0.8,1.3145238858608528,84.83348899452166,B,Medium movement: regular replenishment review
+Hell's Kitchen,65,Sugar Free Vanilla syrup,Flavours,Sugar free syrup,897,717.6,602,0.8,1.2504007694773966,86.08388976399905,B,Medium movement: regular replenishment review
+Hell's Kitchen,72,Ginger Scone,Bakery,Scone,891,2881.95,833,3.2334333733493397,1.2420368847317282,87.32592664873079,B,Medium movement: regular replenishment review
+Hell's Kitchen,84,Chocolate syrup,Flavours,Regular syrup,889,711.2,588,0.8,1.239248923149839,88.56517557188062,B,Medium movement: regular replenishment review
+Hell's Kitchen,64,Hazelnut syrup,Flavours,Regular syrup,867,693.6,576,0.8,1.2085813457490555,89.77375691762967,B,Medium movement: regular replenishment review
+Hell's Kitchen,78,Scottish Cream Scone,Bakery,Scone,781,3514.5,781,4.5,1.0886989977278112,90.86245591535749,B,Medium movement: regular replenishment review
+Hell's Kitchen,70,Cranberry Scone,Bakery,Scone,720,2340.0,720,3.25,1.0036661694801845,91.86612208483767,B,Medium movement: regular replenishment review
+Hell's Kitchen,74,Ginger Biscotti,Bakery,Biscotti,657,2299.5,654,3.5,0.9158453796506684,92.78196746448833,B,Medium movement: regular replenishment review
+Hell's Kitchen,69,Hazelnut Biscotti,Bakery,Biscotti,655,2128.75,655,3.25,0.913057418068779,93.69502488255712,B,Medium movement: regular replenishment review
+Hell's Kitchen,73,Almond Croissant,Bakery,Pastry,646,2422.5,646,3.75,0.9005115909502768,94.5955364735074,B,Medium movement: regular replenishment review
+Hell's Kitchen,75,Croissant,Bakery,Pastry,612,2142.0,612,3.5,0.853116244058157,95.44865271756555,B,Medium movement: regular replenishment review
+Hell's Kitchen,79,Jumbo Savory Scone,Bakery,Scone,607,2276.25,607,3.75,0.8461463401034333,96.29479905766898,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,76,Chocolate Chip Biscotti,Bakery,Biscotti,546,1911.0,546,3.5,0.7611135118558066,97.05591256952479,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,77,Oatmeal Scone,Bakery,Scone,521,1563.0,521,3.0,0.7262639920821892,97.78217656160697,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,8,Civet Cat,Coffee beans,Premium Beans,164,7380.0,94,45.0,0.22861284971493093,98.01078941132191,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,2,Our Old Time Diner Blend,Coffee beans,House blend Beans,89,1602.0,89,18.0,0.12406429039407837,98.13485370171598,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,9,Organic Decaf Blend,Coffee beans,Organic Beans,87,1957.5,87,22.5,0.12127632881218896,98.25613003052818,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,20,Sustainably Grown Organic,Packaged Chocolate,Organic Chocolate,82,623.1999999999999,82,7.599999999999999,0.11430642485746546,98.37043645538564,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,11,Lemon Grass,Loose Tea,Herbal tea,80,716.0,80,8.95,0.11151846327557607,98.48195491866122,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,16,Traditional Blend Chai,Loose Tea,Chai tea,78,698.0999999999999,78,8.95,0.10873050169368666,98.5906854203549,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,1,Brazilian - Organic,Coffee beans,Organic Beans,75,1350.0,75,18.0,0.10454855932085255,98.69523397967576,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,4,Primo Espresso Roast,Coffee beans,Espresso Beans,73,1492.85,73,20.45,0.10176059773896316,98.79699457741472,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,3,Espresso Roast,Coffee beans,Espresso Beans,72,1062.0,72,14.75,0.10036661694801845,98.89736119436274,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,14,Earl Grey,Loose Tea,Black tea,71,635.4499999999999,71,8.95,0.09897263615707376,98.99633383051982,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,17,Morning Sunrise Chai,Loose Tea,Chai tea,68,646.0,68,9.5,0.09479069378423965,99.09112452430405,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,19,Dark chocolate,Packaged Chocolate,Drinking Chocolate,66,422.40000000000003,66,6.4,0.09200273220235025,99.18312725650641,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,83,I Need My Bean! Latte cup,Branded,Housewares,65,910.0,65,14.0,0.09060875141140555,99.2737360079178,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,6,Ethiopia,Coffee beans,Gourmet Beans,64,1344.0,64,21.0,0.08921477062046085,99.36295077853828,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,12,Peppermint,Loose Tea,Herbal tea,61,545.9499999999999,61,8.95,0.08503282824762674,99.4479836067859,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,10,Guatemalan Sustainably Grown,Coffee beans,Green beans,59,590.0,59,10.0,0.08224486666573734,99.53022847345163,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,5,Columbian Medium Roast,Coffee beans,Gourmet Beans,54,810.0,54,15.0,0.07527496271101383,99.60550343616265,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,7,Jamacian Coffee River,Coffee beans,Premium Beans,53,1046.75,53,19.75,0.07388098192006914,99.67938441808272,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,21,Chili Mayan,Packaged Chocolate,Drinking Chocolate,49,653.17,49,13.329999999999998,0.06830505875629034,99.74768947683901,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,13,English Breakfast,Loose Tea,Black tea,48,429.59999999999997,48,8.95,0.06691107796534564,99.81460055480436,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,15,Serenity Green Tea,Loose Tea,Green tea,44,407.0,44,9.25,0.06133515480156684,99.87593570960593,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,18,Spicy Eye Opener Chai,Loose Tea,Chai tea,35,383.25,35,10.95,0.04878932768306452,99.92472503728898,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,82,I Need My Bean! Diner mug,Branded,Housewares,30,360.0,30,12.0,0.04181942372834103,99.96654446101732,C,Low movement: avoid excess ordering and check shelf-life
+Hell's Kitchen,81,I Need My Bean! T-shirt,Branded,Clothing,24,672.0,24,28.0,0.03345553898267282,100.0,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,45,Peppermint Lg,Tea,Brewed herbal tea,1582,4746.0,995,3.0,2.205123916255471,2.205123916255471,A,High movement: monitor availability frequently
+Lower Manhattan,48,English Breakfast Rg,Tea,Brewed Black tea,1550,3875.0,944,2.5,2.1605196398204676,4.365643556075939,A,High movement: monitor availability frequently
+Lower Manhattan,38,Latte,Coffee,Barista Espresso,1541,5778.75,955,3.75,2.1479746870731233,6.513618243149062,A,High movement: monitor availability frequently
+Lower Manhattan,29,Columbian Medium Roast Rg,Coffee,Gourmet brewed coffee,1523,3807.5,950,2.5,2.122884781578434,8.636503024727496,A,High movement: monitor availability frequently
+Lower Manhattan,32,Ethiopia Rg,Coffee,Gourmet brewed coffee,1515,4545.0,930,3.0,2.111733712469683,10.748236737197178,A,High movement: monitor availability frequently
+Lower Manhattan,54,Morning Sunrise Chai Rg,Tea,Brewed Chai tea,1509,3772.5,911,2.5,2.10337041063812,12.8516071478353,A,High movement: monitor availability frequently
+Lower Manhattan,51,Earl Grey Lg,Tea,Brewed Black tea,1504,4512.0,894,3.0,2.0964009924451505,14.94800814028045,A,High movement: monitor availability frequently
+Lower Manhattan,39,Latte Rg,Coffee,Barista Espresso,1503,6387.75,923,4.25,2.095007108806557,17.043015249087006,A,High movement: monitor availability frequently
+Lower Manhattan,36,Jamaican Coffee River Lg,Coffee,Premium brewed coffee,1496,5610.0,965,3.75,2.0852499233364,19.128265172423404,A,High movement: monitor availability frequently
+Lower Manhattan,44,Peppermint Rg,Tea,Brewed herbal tea,1495,3737.5,902,2.5,2.083856039697806,21.21212121212121,A,High movement: monitor availability frequently
+Lower Manhattan,31,Ethiopia Sm,Coffee,Gourmet brewed coffee,1491,3280.2000000000003,869,2.2,2.0782805051434305,23.290401717264643,A,High movement: monitor availability frequently
+Lower Manhattan,23,Our Old Time Diner Blend Rg,Coffee,Drip coffee,1480,3700.0,912,2.5,2.062947785118898,25.35334950238354,A,High movement: monitor availability frequently
+Lower Manhattan,46,Serenity Green Tea Rg,Tea,Brewed Green tea,1466,3665.0,894,2.5,2.0434334141785846,27.396782916562124,A,High movement: monitor availability frequently
+Lower Manhattan,59,Dark chocolate Lg,Drinking Chocolate,Hot chocolate,1461,6574.5,912,4.5,2.036463995985615,29.43324691254774,A,High movement: monitor availability frequently
+Lower Manhattan,50,Earl Grey Rg,Tea,Brewed Black tea,1461,3652.5,896,2.5,2.036463995985615,31.469710908533354,A,High movement: monitor availability frequently
+Lower Manhattan,34,Jamaican Coffee River Sm,Coffee,Premium brewed coffee,1460,3577.0000000000005,931,2.45,2.035070112347021,33.50478102088037,A,High movement: monitor availability frequently
+Lower Manhattan,30,Columbian Medium Roast Lg,Coffee,Gourmet brewed coffee,1450,4350.0,870,3.0,2.021131275961083,35.52591229684146,A,High movement: monitor availability frequently
+Lower Manhattan,52,Traditional Blend Chai Rg,Tea,Brewed Chai tea,1445,3612.5,906,2.5,2.0141618577681135,37.54007415460957,A,High movement: monitor availability frequently
+Lower Manhattan,65,Sugar Free Vanilla syrup,Flavours,Sugar free syrup,1441,1152.8000000000002,830,0.8,2.008586323213738,39.54866047782331,A,High movement: monitor availability frequently
+Lower Manhattan,42,Lemon Grass Rg,Tea,Brewed herbal tea,1436,3590.0,863,2.5,2.001616905020769,41.55027738284408,A,High movement: monitor availability frequently
+Lower Manhattan,60,Sustainably Grown Organic Rg,Drinking Chocolate,Hot chocolate,1413,5298.75,889,3.75,1.9695575813331103,43.51983496417719,A,High movement: monitor availability frequently
+Lower Manhattan,41,Cappuccino Lg,Coffee,Barista Espresso,1412,6001.0,894,4.25,1.9681636976945165,45.48799866187171,A,High movement: monitor availability frequently
+Lower Manhattan,87,Ouro Brasileiro shot,Coffee,Barista Espresso,1408,3846.0,859,2.7265424912689173,1.9625881631401412,47.45058682501185,A,High movement: monitor availability frequently
+Lower Manhattan,26,Brazilian Rg,Coffee,Organic brewed coffee,1407,4221.0,878,3.0,1.9611942795015471,49.411781104513395,A,High movement: monitor availability frequently
+Lower Manhattan,25,Brazilian Sm,Coffee,Organic brewed coffee,1394,3066.8,866,2.2,1.9430737921998273,51.35485489671322,A,High movement: monitor availability frequently
+Lower Manhattan,49,English Breakfast Lg,Tea,Brewed Black tea,1392,4176.0,877,3.0,1.9402860249226395,53.29514092163586,A,High movement: monitor availability frequently
+Lower Manhattan,40,Cappuccino,Coffee,Barista Espresso,1370,5137.5,855,3.75,1.9096205848735746,55.204761506509435,A,High movement: monitor availability frequently
+Lower Manhattan,33,Ethiopia Lg,Coffee,Gourmet brewed coffee,1367,4784.5,825,3.5,1.9054389339577933,57.11020044046723,A,High movement: monitor availability frequently
+Lower Manhattan,57,Spicy Eye Opener Chai Lg,Tea,Brewed Chai tea,1365,4231.5,870,3.1,1.9026511666806054,59.01285160714784,A,High movement: monitor availability frequently
+Lower Manhattan,22,Our Old Time Diner Blend Sm,Coffee,Drip coffee,1359,2718.0,838,2.0,1.8942878648490424,60.90713947199688,A,High movement: monitor availability frequently
+Lower Manhattan,55,Morning Sunrise Chai Lg,Tea,Brewed Chai tea,1356,5424.0,824,4.0,1.8901062139332607,62.797245685930136,A,High movement: monitor availability frequently
+Lower Manhattan,27,Brazilian Lg,Coffee,Organic brewed coffee,1349,4721.5,831,3.5,1.880349028463104,64.67759471439324,A,High movement: monitor availability frequently
+Lower Manhattan,61,Sustainably Grown Organic Lg,Drinking Chocolate,Hot chocolate,1329,6312.75,841,4.75,1.852471355691227,66.53006607008447,A,High movement: monitor availability frequently
+Lower Manhattan,47,Serenity Green Tea Lg,Tea,Brewed Green tea,1327,3981.0,806,3.0,1.8496835884140392,68.37974965849851,A,High movement: monitor availability frequently
+Lower Manhattan,43,Lemon Grass Lg,Tea,Brewed herbal tea,1307,3921.0,775,3.0,1.821805915642162,70.20155557414067,A,High movement: monitor availability frequently
+Lower Manhattan,37,Espresso shot,Coffee,Barista Espresso,1300,3900.0,834,3.0,1.8120487301720052,72.01360430431268,A,High movement: monitor availability frequently
+Lower Manhattan,56,Spicy Eye Opener Chai Rg,Tea,Brewed Chai tea,1275,3251.25,770,2.55,1.7772016392071588,73.79080594351983,A,High movement: monitor availability frequently
+Lower Manhattan,53,Traditional Blend Chai Lg,Tea,Brewed Chai tea,1239,3717.0,785,3.0,1.7270218282177803,75.51782777173761,A,High movement: monitor availability frequently
+Lower Manhattan,58,Dark chocolate Rg,Drinking Chocolate,Hot chocolate,1231,4308.5,763,3.5,1.7158707591090296,77.23369853084664,A,High movement: monitor availability frequently
+Lower Manhattan,28,Columbian Medium Roast Sm,Coffee,Gourmet brewed coffee,1217,2434.0,773,2.0,1.6963563881687158,78.93005491901536,A,High movement: monitor availability frequently
+Lower Manhattan,35,Jamaican Coffee River Rg,Coffee,Premium brewed coffee,1200,3720.0,721,3.1,1.6726603663126203,80.60271528532797,A,High movement: monitor availability frequently
+Lower Manhattan,24,Our Old Time Diner Blend Lg,Coffee,Drip coffee,1133,3399.0,725,3.0,1.5792701625268322,82.18198544785481,B,Medium movement: regular replenishment review
+Lower Manhattan,84,Chocolate syrup,Flavours,Regular syrup,1099,879.2,697,0.8,1.5318781188146413,83.71386356666946,B,Medium movement: regular replenishment review
+Lower Manhattan,63,Carmel syrup,Flavours,Regular syrup,1098,878.4000000000001,744,0.8,1.5304842351760475,85.2443478018455,B,Medium movement: regular replenishment review
+Lower Manhattan,64,Hazelnut syrup,Flavours,Regular syrup,1071,856.8000000000001,659,0.8,1.4928493769340136,86.73719717877951,B,Medium movement: regular replenishment review
+Lower Manhattan,71,Chocolate Croissant,Bakery,Pastry,1031,3882.23,1031,3.7654995150339476,1.4370940313902596,88.17429121016977,B,Medium movement: regular replenishment review
+Lower Manhattan,72,Ginger Scone,Bakery,Scone,1001,3023.66,851,3.085969447708578,1.395277522232444,89.56956873240222,B,Medium movement: regular replenishment review
+Lower Manhattan,75,Croissant,Bakery,Pastry,736,2598.88,736,3.5310869565217393,1.0258983580050738,90.5954670904073,B,Medium movement: regular replenishment review
+Lower Manhattan,76,Chocolate Chip Biscotti,Bakery,Biscotti,726,2555.96,726,3.5206060606060605,1.011959521619135,91.60742661202643,B,Medium movement: regular replenishment review
+Lower Manhattan,79,Jumbo Savory Scone,Bakery,Scone,721,2725.37,721,3.7799861303744797,1.004990103426166,92.6124167154526,B,Medium movement: regular replenishment review
+Lower Manhattan,69,Hazelnut Biscotti,Bakery,Biscotti,709,2321.26,709,3.273991537376587,0.9882634997630398,93.60068021521563,B,Medium movement: regular replenishment review
+Lower Manhattan,70,Cranberry Scone,Bakery,Scone,687,2252.19,687,3.278296943231441,0.957598059713975,94.5582782749296,B,Medium movement: regular replenishment review
+Lower Manhattan,77,Oatmeal Scone,Bakery,Scone,646,1938.0,646,3.0,0.9004488305316272,95.45872710546124,B,Medium movement: regular replenishment review
+Lower Manhattan,73,Almond Croissant,Bakery,Pastry,642,2409.38,642,3.7529283489096574,0.8948732959772517,96.35360040143848,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,78,Scottish Cream Scone,Bakery,Scone,601,2721.45,601,4.52820299500832,0.837724066794904,97.19132446823339,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,74,Ginger Biscotti,Bakery,Biscotti,540,1900.56,540,3.5195555555555553,0.7526971648406792,97.94402163307407,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,83,I Need My Bean! Latte cup,Branded,Housewares,148,2072.0,137,14.0,0.20629477851188982,98.15031641158596,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,82,I Need My Bean! Diner mug,Branded,Housewares,144,1728.0,126,12.0,0.20071924395751442,98.35103565554347,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,1,Brazilian - Organic,Coffee beans,Organic Beans,92,1656.0,87,18.0,0.12823729475063422,98.4792729502941,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,20,Sustainably Grown Organic,Packaged Chocolate,Organic Chocolate,89,676.4,89,7.6,0.12405564383485267,98.60332859412897,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,81,I Need My Bean! T-shirt,Branded,Clothing,86,2408.0,86,28.0,0.11987399291907112,98.72320258704804,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,6,Ethiopia,Coffee beans,Gourmet Beans,79,1659.0,79,21.0,0.11011680744891417,98.83331939449694,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,9,Organic Decaf Blend,Coffee beans,Organic Beans,75,1710.0,75,22.8,0.10454127289453877,98.93786066739149,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,15,Serenity Green Tea,Loose Tea,Green tea,73,675.25,73,9.25,0.10175350561735107,99.03961417300884,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,13,English Breakfast,Loose Tea,Black tea,58,519.0999999999999,58,8.95,0.08084525103844331,99.12045942404728,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,21,Chili Mayan,Packaged Chocolate,Drinking Chocolate,52,693.16,52,13.33,0.07248194920688021,99.19294137325416,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,8,Civet Cat,Coffee beans,Premium Beans,51,2295.0,51,45.0,0.07108806556828635,99.26402943882245,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,18,Spicy Eye Opener Chai,Loose Tea,Chai tea,50,547.5,50,10.95,0.06969418192969251,99.33372362075214,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,2,Our Old Time Diner Blend,Coffee beans,House blend Beans,48,864.0,48,18.0,0.06690641465250481,99.40063003540465,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,17,Morning Sunrise Chai,Loose Tea,Chai tea,48,456.0,48,9.5,0.06690641465250481,99.46753645005715,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,3,Espresso Roast,Coffee beans,Espresso Beans,46,678.5,46,14.75,0.06411864737531711,99.53165509743246,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,16,Traditional Blend Chai,Loose Tea,Chai tea,44,393.79999999999995,44,8.95,0.06133088009812941,99.59298597753059,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,7,Jamacian Coffee River,Coffee beans,Premium Beans,42,829.5,42,19.75,0.05854311282094171,99.65152909035153,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,14,Earl Grey,Loose Tea,Black tea,41,366.95,41,8.95,0.05714922918234786,99.70867831953389,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,19,Dark chocolate,Packaged Chocolate,Drinking Chocolate,39,249.60000000000002,39,6.4,0.054361461905160155,99.76303978143905,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,5,Columbian Medium Roast,Coffee beans,Gourmet Beans,37,555.0,37,15.0,0.051573694627972455,99.81461347606702,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,12,Peppermint,Loose Tea,Herbal tea,37,331.15,37,8.95,0.051573694627972455,99.86618717069499,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,10,Guatemalan Sustainably Grown,Coffee beans,Green beans,35,350.0,35,10.0,0.048785927350784755,99.91497309804578,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,4,Primo Espresso Roast,Coffee beans,Espresso Beans,31,633.9499999999999,31,20.45,0.043210392796409355,99.95818349084219,C,Low movement: avoid excess ordering and check shelf-life
+Lower Manhattan,11,Lemon Grass,Loose Tea,Herbal tea,30,268.5,30,8.95,0.041816509157815505,100.0,C,Low movement: avoid excess ordering and check shelf-life

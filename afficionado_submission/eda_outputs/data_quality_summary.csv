@@ -1,0 +1,11 @@
+check,result
+source_rows,149116
+analysed_rows,149116
+missing_values_original_columns,0
+exact_duplicate_rows,0
+duplicate_transaction_ids,0
+product_ids_with_multiple_prices,15
+rows_not_at_modal_price_per_product,1262
+full_transaction_date_present,False
+reporting_years,2025
+gross_sales_currency_unspecified,698812.33

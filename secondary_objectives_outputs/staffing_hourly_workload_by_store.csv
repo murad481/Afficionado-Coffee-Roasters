@@ -1,0 +1,44 @@
+store_location,hour,hour_label,transactions,units_sold,gross_sales,store_transaction_share_pct,workload_index_vs_store_hour_mean,relative_workload,planning_action
+Astoria,7,7:00 AM,4181,5865,19028.8,8.263009150378466,1.0741911895492007,HIGH,Review additional staffing coverage
+Astoria,8,8:00 AM,4966,6756,22805.9,9.81442320994486,1.275875017292832,HIGH,Review additional staffing coverage
+Astoria,9,9:00 AM,5083,7055,23183.57,10.04565307614775,1.3059348998992075,HIGH,Review additional staffing coverage
+Astoria,10,10:00 AM,5291,7388,24426.12,10.456728393841775,1.3593746911994309,HIGH,Review additional staffing coverage
+Astoria,11,11:00 AM,3413,4892,15498.13,6.745192592738987,0.8768750370560684,LOW,Review lean coverage without harming service
+Astoria,12,12:00 PM,3438,4955,15681.2,6.79460068380798,0.8832980888950375,NORMAL,Use as baseline staffing reference
+Astoria,13,1:00 PM,3456,4894,15947.87,6.830174509377655,0.8879226862190953,NORMAL,Use as baseline staffing reference
+Astoria,14,2:00 PM,3319,4661,15175.27,6.559418170319571,0.8527243621415443,LOW,Review lean coverage without harming service
+Astoria,15,3:00 PM,3423,4754,15651.95,6.764955829166584,0.879444257791656,LOW,Review lean coverage without harming service
+Astoria,16,4:00 PM,3599,4982,16110.85,7.112788790292298,0.9246625427379989,NORMAL,Use as baseline staffing reference
+Astoria,17,5:00 PM,3402,4909,15839.3,6.723453032668631,0.8740488942469219,LOW,Review lean coverage without harming service
+Astoria,18,6:00 PM,3463,4894,15951.3,6.844008774876974,0.8897211407340067,NORMAL,Use as baseline staffing reference
+Astoria,19,7:00 PM,3565,4986,16943.65,7.0455937864384675,0.9159271922370008,NORMAL,Use as baseline staffing reference
+Hell's Kitchen,6,6:00 AM,1676,2349,7531.17,3.3034394402286393,0.49551591603429584,LOW,Review lean coverage without harming service
+Hell's Kitchen,7,7:00 AM,3455,4734,15961.05,6.8098945501133334,1.021484182517,NORMAL,Use as baseline staffing reference
+Hell's Kitchen,8,8:00 AM,6909,9653,31544.44,13.617818074307678,2.0426727111461513,HIGH,Review additional staffing coverage
+Hell's Kitchen,9,9:00 AM,6767,9393,32874.29,13.337932393810977,2.0006898590716466,HIGH,Review additional staffing coverage
+Hell's Kitchen,10,10:00 AM,6957,9873,33605.81,13.712427318419238,2.0568640977628854,HIGH,Review additional staffing coverage
+Hell's Kitchen,11,11:00 AM,3598,5053,17926.54,7.091751256529023,1.0637626884793534,HIGH,Review additional staffing coverage
+Hell's Kitchen,12,12:00 PM,2442,3544,11343.1,4.813245294175618,0.7219867941263427,LOW,Review lean coverage without harming service
+Hell's Kitchen,13,1:00 PM,2625,3782,12070.1,5.173943037350941,0.7760914556026411,NORMAL,Use as baseline staffing reference
+Hell's Kitchen,14,2:00 PM,2754,3942,12297.5,5.428205380900759,0.8142308071351138,NORMAL,Use as baseline staffing reference
+Hell's Kitchen,15,3:00 PM,2505,3575,11311.25,4.937419927072042,0.7406129890608061,NORMAL,Use as baseline staffing reference
+Hell's Kitchen,16,4:00 PM,2691,3751,11990.48,5.304030748004336,0.7956046122006504,NORMAL,Use as baseline staffing reference
+Hell's Kitchen,17,5:00 PM,2818,4041,12789.5,5.554351039716172,0.8331526559574258,NORMAL,Use as baseline staffing reference
+Hell's Kitchen,18,6:00 PM,2608,3854,11863.21,5.140435596728097,0.7710653395092145,NORMAL,Use as baseline staffing reference
+Hell's Kitchen,19,7:00 PM,2402,3415,10766.36,4.734404257415985,0.7101606386123978,LOW,Review lean coverage without harming service
+Hell's Kitchen,20,8:00 PM,528,778,2636.37,1.0407016852271607,0.1561052527840741,LOW,Review lean coverage without harming service
+Lower Manhattan,6,6:00 AM,2918,4516,14369.1,6.106902180737516,0.9160353271106274,NORMAL,Use as baseline staffing reference
+Lower Manhattan,7,7:00 AM,5792,8850,28536.62,12.121719475953288,1.8182579213929932,HIGH,Review additional staffing coverage
+Lower Manhattan,8,8:00 AM,5779,8788,28349.53,12.094512577958227,1.814176886693734,HIGH,Review additional staffing coverage
+Lower Manhattan,9,9:00 AM,5914,8922,29111.67,12.377045749445397,1.8565568624168096,HIGH,Review additional staffing coverage
+Lower Manhattan,10,10:00 AM,6297,9452,30641.46,13.178602821146038,1.9767904231719058,HIGH,Review additional staffing coverage
+Lower Manhattan,11,11:00 AM,2755,4090,12894.47,5.765769536645599,0.8648654304968398,NORMAL,Use as baseline staffing reference
+Lower Manhattan,12,12:00 PM,2828,4191,13168.49,5.918546733079403,0.8877820099619104,NORMAL,Use as baseline staffing reference
+Lower Manhattan,13,1:00 PM,2633,3763,12349.48,5.510443263153489,0.8265664894730234,NORMAL,Use as baseline staffing reference
+Lower Manhattan,14,2:00 PM,2860,4304,13831.97,5.985517558913398,0.8978276338370097,NORMAL,Use as baseline staffing reference
+Lower Manhattan,15,3:00 PM,3051,4594,14769.9,6.385249675610062,0.9577874513415093,NORMAL,Use as baseline staffing reference
+Lower Manhattan,16,4:00 PM,2803,4148,13021.42,5.866225775396592,0.8799338663094889,NORMAL,Use as baseline staffing reference
+Lower Manhattan,17,5:00 PM,2525,3750,11505.51,5.284416725963752,0.7926625088945628,LOW,Review lean coverage without harming service
+Lower Manhattan,18,6:00 PM,1427,2078,6471.69,2.9864802645347623,0.4479720396802143,LOW,Review lean coverage without harming service
+Lower Manhattan,19,7:00 PM,125,194,736.67,0.2616047884140471,0.039240718262107066,LOW,Review lean coverage without harming service
+Lower Manhattan,20,8:00 PM,75,102,299.27,0.1569628730484283,0.02354443095726424,LOW,Review lean coverage without harming service

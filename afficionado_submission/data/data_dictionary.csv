@@ -1,0 +1,12 @@
+column,description
+transaction_id,Unique transaction identifier
+year,Reporting year (2025)
+transaction_time,Time of transaction (HH:MM:SS)
+transaction_qty,Quantity purchased
+unit_price,Price per unit
+store_id,Store identifier
+store_location,Physical store location
+product_id,Product identifier
+product_category,Broad product group
+product_type,Product variant / type
+product_detail,Specific product description
